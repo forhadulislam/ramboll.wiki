@@ -47,11 +47,8 @@ To append a new column in a existing DataFrame:
 Here we are iterating over a the stops information and appending the information to the main DataFrame.
 
 `for i, row in stdata.iterrows():
-
     stop_id = int(row['stop_id'])
-
     data.loc[(data.stopid == stop_id), 'lat'] = row['stop_lat']
-
     data.loc[(data.stopid == stop_id), 'long'] = row['stop_lon']`
 
 
