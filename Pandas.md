@@ -44,13 +44,15 @@ To append a new column in a existing DataFrame:
 
 ### Iterating over one DataFrame and appending data on another DataFrame
 
-`for i, row in stdata.iterrows():`
+Here we are iterating over a the stops information and appending the information to the main DataFrame.
 
-    `stop_id = int(row['stop_id'])`
+`for i, row in stdata.iterrows():
 
-    `data.loc[(data.stopid == stop_id), 'lat'] = row['stop_lat']`
+    stop_id = int(row['stop_id'])
 
-    `data.loc[(data.stopid == stop_id), 'long'] = row['stop_lon']`
+    data.loc[(data.stopid == stop_id), 'lat'] = row['stop_lat']
+
+    data.loc[(data.stopid == stop_id), 'long'] = row['stop_lon']`
 
 
 
