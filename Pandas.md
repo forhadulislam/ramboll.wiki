@@ -42,5 +42,15 @@ To append a new column in a existing DataFrame:
 `df.loc[:, 'latitude'] = 0`
 
 
+### Iterating over one DataFrame and appending data on another DataFrame
+
+`for i, row in stdata.iterrows():`
+
+    `stop_id = int(row['stop_id'])`
+
+    `data.loc[(data.stopid == stop_id), 'lat'] = row['stop_lat']`
+
+    `data.loc[(data.stopid == stop_id), 'long'] = row['stop_lon']`
+
 
 
