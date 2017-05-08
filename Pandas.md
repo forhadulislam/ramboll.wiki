@@ -10,6 +10,15 @@ To read a file we have to use read_csv function. Here is an example:
 
 `data = data.reindex(columns=[ 'column1', 'column2','stopid'])`
 
+### Get unique data
+
+To get the unique data from the DafaFrame we can use `duplicated` function. 
+
+lines = data.loc[~data['lineid'].duplicated()]
+
+
+
+
 
 
 
