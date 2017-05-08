@@ -28,9 +28,9 @@ Pandas has the feature to export the data for various formats. It has `to_dict`,
 
 Here are some examples:
 
-`outd= lines.to_dict(orient="index")`
+`out = lines.to_dict(orient="index")` # For Dictionary
 
-`out = lines.to_json(orient='records')`   
+`out = lines.to_json(orient='records')` # For json
 
 
 
