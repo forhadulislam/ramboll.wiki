@@ -33,7 +33,13 @@ Here are some examples:
 `out = lines.to_json(orient='records')` # For json
 
 
+### Adding a new column
 
+To append a new column in a existing DataFrame:
+
+df.loc[:, 'NewCol'] = 'New_Val'
+
+df.loc[:, 'latitude'] = 0
 
 
 
