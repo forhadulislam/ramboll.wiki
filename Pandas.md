@@ -22,6 +22,10 @@ To get the unique data from the DafaFrame we can use `duplicated` function.
 `filter = data[(data["zone"] == int(zone)) & (data["variation"] == str(variation))]`
 
 
+### Export data
+
+Pandas has the feature to export the data 
+
 
 
 
