@@ -1,0 +1,15 @@
+pandas is an open source library which provides high-performance data structures and data analysis tools for the Python.
+
+Here we are sharing some Lessons for Python Pandas. 
+
+### Read files ( CSV )
+
+To read a file we have to use read_csv function. Here is an example:
+
+data = pd.read_csv('../waltti.csv', quotechar='"', low_memory=False)
+data = data.reindex(columns=[ 'column1', 'column2','stopid'])
+
+
+
+
+
