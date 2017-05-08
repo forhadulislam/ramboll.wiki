@@ -24,7 +24,13 @@ To get the unique data from the DafaFrame we can use `duplicated` function.
 
 ### Export data
 
-Pandas has the feature to export the data 
+Pandas has the feature to export the data for various formats. It has `to_dict`, `to_json`, `to_html` functions and many more.
+
+Here are some examples:
+
+`outd= lines.to_dict(orient="index")`
+
+`out = lines.to_json(orient='records')`   
 
 
 
