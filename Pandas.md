@@ -14,7 +14,12 @@ To read a file we have to use read_csv function. Here is an example:
 
 To get the unique data from the DafaFrame we can use `duplicated` function. 
 
-lines = data.loc[~data['lineid'].duplicated()]
+`lines = data.loc[~data['lineid'].duplicated()]`
+
+
+### Filter data
+
+`filter = data[(data["zone"] == int(zone)) & (data["variation"] == str(variation))]`
 
 
 
