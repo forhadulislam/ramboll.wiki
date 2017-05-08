@@ -37,9 +37,9 @@ Here are some examples:
 
 To append a new column in a existing DataFrame:
 
-df.loc[:, 'NewCol'] = 'New_Val'
+`df.loc[:, 'NewCol'] = 'New_Val'`
 
-df.loc[:, 'latitude'] = 0
+`df.loc[:, 'latitude'] = 0`
 
 
 
