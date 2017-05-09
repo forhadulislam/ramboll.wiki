@@ -52,4 +52,10 @@ Here we are iterating over a the stops information and appending the information
     data.loc[(data.stopid == stop_id), 'long'] = row['stop_lon']`
 
 
+### Get max value
+
+`df.loc[df['Value'].idxmax()]`
+
+
+
 
